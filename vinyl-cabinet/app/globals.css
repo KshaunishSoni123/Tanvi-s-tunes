@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme inline {
+  --color-olive: #6a7135;
+  --color-olive-dark: #4e5424;
+  --color-vinyl-orange: #f2912c;
+  --color-vinyl-burnt: #c4421b;
+  --color-vinyl-gold: #ffd147;
+  --color-cream: #fff8e7;
+  --color-cream-dark: #f3e6c8;
+  --color-ink: #1f1815;
+
+  --font-arcade: var(--font-arcade);
+  --font-pixel: var(--font-pixel);
+  --font-mono-body: var(--font-mono-body);
+}
+
+body {
+  background-color: #6a7135;
+  color: #1f1815;
+  font-family: var(--font-mono-body), monospace;
+}
+
+.pixel-art {
+  image-rendering: pixelated;
+}
+
+/* Chunky retro sunset-gradient pixel lettering with crisp pixel outline */
+.pixel-title {
+  font-family: var(--font-arcade), monospace;
+  text-transform: uppercase;
+  line-height: 1.35;
+  background: linear-gradient(
+    180deg,
+    #ffd147 0% 34%,
+    #f2912c 34% 68%,
+    #c4421b 68% 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter:
+    drop-shadow(2px 0 0 #1f1815)
+    drop-shadow(-2px 0 0 #1f1815)
+    drop-shadow(0 2px 0 #1f1815)
+    drop-shadow(0 -2px 0 #1f1815)
+    drop-shadow(3px 3px 0 #1f1815);
+}
+
+/* Reusable cream paper card with hard pixel border & drop shadow */
+.pixel-card {
+  background-color: #fff8e7;
+  border: 3px solid #1f1815;
+  box-shadow: 5px 5px 0 #1f1815;
+}
+
+.pixel-btn {
+  font-family: var(--font-pixel), monospace;
+  text-transform: uppercase;
+  border: 2px solid #1f1815;
+  box-shadow: 3px 3px 0 #1f1815;
+  transition: transform 80ms ease, box-shadow 80ms ease;
+}
+
+.pixel-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #1f1815;
+}
+
+.pixel-btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 #1f1815;
+}
